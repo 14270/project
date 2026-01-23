@@ -1,0 +1,63 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE",
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "The fintech industry is undergoing a seismic shift. Artificial Intelligence (AI) and blockchain are not just buzzwords anymore; they are the foundation of a new financial era.\r\n\r\nAI is revolutionizing how we handle transactions, detect fraud, and provide personalized financial advice. Machine learning models can analyze vast amounts of data in real-time to predict market trends and manage risks more effectively than ever before.\r\n\r\nMeanwhile, blockchain technology is providing the transparency and security that financial systems have long craved. Decentralized finance (DeFi) is challenging traditional banking structures, offering faster and more accessible services to people around the world.\r\n\r\nAs these technologies continue to mature, we can expect even more innovation. From central bank digital currencies (CBDCs) to automated smart contracts, the future of fintech is bright and full of possibilities.",
+      "authorName": "Arjun Mehta",
+      "authorRole": "Senior Financial Analyst",
+      "authorImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Arjun"
+    },
+    {
+      "id": 2,
+      "title": "The Rise of Sustainable Tech",
+      "category": [
+        "ENVIRONMENT",
+        "TECH"
+      ],
+      "description": "How green technology is fighting climate change",
+      "date": "2026-01-12T10:30:00.000Z",
+      "coverImage": "https://images.pexels.com/photos/356036/pexels-photo-356036.jpeg",
+      "content": "Sustainable technology, often referred to as green tech, is becoming a critical tool in our global effort to combat climate change. From renewable energy sources like solar and wind to energy-efficient appliances and carbon capture technologies, the scope of green tech is vast.\r\n\r\nOne of the most promising areas is the electrification of transport. Electric vehicles (EVs) are becoming more affordable and accessible, reducing our reliance on fossil fuels and lowering greenhouse gas emissions.\r\n\r\nFurthermore, the integration of IoT and AI in smart grids is optimizing energy consumption and reducing waste. By monitors and adjusting energy flow in real-time, these systems ensure that we use resources as efficiently as possible.\r\n\r\nInvesting in sustainable technology is not just an ethical choice; it's an economic imperative. As the world transitions to a low-carbon economy, green tech will be the driving force behind new jobs and sustainable growth.",
+      "authorName": "Arjun Mehta",
+      "authorRole": "Sustainability Expert",
+      "authorImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
+    },
+    {
+      "title": "The Start up",
+      "category": [
+        "TECH"
+      ],
+      "description": "We create custom wall art and murals that transform spaces into inspiring experiences. From concept to completion, we blend creativity, quality, and craftsmanship to bring walls to life.",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "We are a creative startup specializing in custom wall art, wall murals, and interior wall designs that elevate modern spaces.\nOur goal is simple—to turn plain walls into powerful visual stories that reflect personality, purpose, and style.\n\nWe work across residential, commercial, and corporate environments, offering tailored wall art solutions using a wide range of materials, techniques, and surfaces. Every project is approached with careful planning, artistic vision, and attention to detail.\n\nFrom idea development and design to professional execution, we ensure high-quality results that are visually striking and long-lasting. We believe wall art is more than decoration—it’s an experience that brings energy and identity to a space.\n\nDriven by creativity, reliability, and a passion for art, we are committed to delivering on time while maintaining the highest standards of craftsmanship. Our work speaks for itself, and every wall we design carries our dedication and heart.",
+      "date": "2026-01-23T08:12:31.595Z",
+      "id": 3,
+      "authorName": "Arjun Mehta",
+      "authorRole": "Founder & Creative Director",
+      "authorImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Arjun"
+    },
+    {
+      "id": 4,
+      "title": "Role of a Business Analyst",
+      "category": [
+        "CAREER",
+        "BUSINESS"
+      ],
+      "description": "Understanding the key responsibilities and skills of a modern Business Analyst.",
+      "date": "2026-01-23T10:49:12.000Z",
+      "coverImage": "/business-analyst.jpg",
+      "content": "A Business Analyst (BA) acts as a bridge between business problems and technology solutions. They analyze processes, identify requirements, and deliver data-driven recommendations to executives and stakeholders.\n\nKey responsibilities include:\n- Requirement Gathering\n- Process Modeling\n- Data Analysis\n- Stakeholder Communication\n\nIn today's fast-paced environment, BAs also need to understand technical architectures and agile methodologies to ensure projects deliver maximum value.",
+      "authorName": "Nitish T.",
+      "authorRole": "Business Strategy Consultant",
+      "authorImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nitish"
+    }
+  ]
+}
